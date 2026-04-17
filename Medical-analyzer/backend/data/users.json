@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Test Patient",
+    "email": "test@demo.com",
+    "password": "$2b$12$qi4vDp.iMHa0Y6Gg6gu2geACg6yJB3RDsupUZbh307vDWoLkUXlSK",
+    "role": "patient",
+    "age": 30,
+    "gender": "male",
+    "_id": "055cbad8147f4fd681ac2454"
+  },
+  {
+    "name": "Dr. Sarah Wilson",
+    "email": "doctor@demo.com",
+    "password": "$2b$12$wb6aiCAd0QQio/IeLYPEzuTmdBqnJjOR3wMm3Bz.rH.VXe3K9pUee",
+    "role": "doctor",
+    "age": 42,
+    "gender": "female",
+    "_id": "e7afc2a6c1b94836a3d4f068"
+  },
+  {
+    "name": "John Smith",
+    "email": "john@test.com",
+    "password": "$2b$12$6kgqiGiyJIqUU5TzrzW4uO7.M0kEB9BT/BpfoIIOAks6FZCLkBIIC",
+    "role": "patient",
+    "age": 35,
+    "gender": "male",
+    "_id": "23b70394da764461ab23e708"
+  },
+  {
+    "name": "Mayuresh",
+    "email": "mayuresh@gmail.com",
+    "password": "$2b$12$BR1c15mALHC/RGl5pbk1NeNg8.IRwA9qAuj4UEeEAh8MHMD79lU.u",
+    "role": "patient",
+    "age": 21,
+    "gender": "male",
+    "_id": "3f49f02a1cab4642ad3f1976"
+  },
+  {
+    "name": "Dr. Smith",
+    "email": "drsmith@gmail.com",
+    "password": "$2b$12$lGR7s/WBdmWb2.dZDtAPTeLEPh/L0zAonSCDfQHKcBs2FK7qc6Qg.",
+    "role": "doctor",
+    "age": 45,
+    "gender": "male",
+    "_id": "5806897fe435408cadc03dc4"
+  }
+]
